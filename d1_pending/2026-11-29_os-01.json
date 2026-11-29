@@ -1,0 +1,42 @@
+{
+  "peptide_name": "OS-01 (Pep 14)",
+  "slug": "os-01",
+  "Category": "Skin & Hair Health",
+  "primary_focus": "Senomorphic peptide targeting senescent cell SASP in skin; peer-reviewed RCT data showing improved skin barrier function, reduced TEWL, and reduced systemic inflammation markers in older adults",
+  "nicknames": ["Pep 14", "OSCP1", "OS-01 EYE", "OS-01 FACE", "OS-01 BODY", "OS-01 peptide", "OneSkin peptide"],
+  "Status": "Cosmetic Grade",
+  "rank": 76,
+  "As Of": "2026-11-29",
+  "molecular_data": {
+    "structure_type": "Synthetic 11-amino acid peptide",
+    "sequence": "Proprietary (not publicly disclosed)",
+    "also_known_as": "Pep 14 (research literature), OSCP1",
+    "route": "Topical application",
+    "mechanism": "Senomorphic SASP modulation; reduces senescent cell pro-inflammatory signaling (IL-6, IL-8, MMP-3); preserves dermal fibroblast and keratinocyte function; reduces SA-β-galactosidase activity and p16INK4a expression",
+    "developer": "OneSkin Technologies (San Francisco, CA)",
+    "products": "OS-01 FACE, OS-01 BODY, OS-01 EYE"
+  },
+  "Sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/38400612/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12127787/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11975214/",
+    "https://lifespan.io/news/os-01-peptide-tested-in-skin-aging-pilot-study/"
+  ],
+  "forum_topic_url": null,
+  "discovery_date": "2026-11-29",
+  "discovery_source": "WebSearch — peer-reviewed clinical publications in J Cosmetic Dermatology (2024, 2025) and Int J Cosmetic Science (2025); first systemic inflammation finding in body lotion pilot (PMC11975214)",
+  "faqs": [
+    {
+      "question": "What makes OS-01 a 'senomorphic' peptide rather than a senolytic?",
+      "answer": "Senolytics kill senescent cells; senomorphics like OS-01 leave cells alive but suppress SASP — the pro-inflammatory secretions that senescent cells emit. This reduces IL-6, IL-8, MMP-3 and other inflammaging signals without cell ablation, making it appropriate for cosmetic topical use."
+    },
+    {
+      "question": "What do the peer-reviewed human trials actually show for OS-01?",
+      "answer": "Three studies have been published: a 2024 split-face RCT (n=22) showing improved TEWL; a 2025 body lotion pilot (n=52 women 61-85) showing improved barrier function and reduced systemic CRP; and a 2025 single-arm periorbital study (n=22) showing improved hydration and firmness. All are small and by OneSkin-affiliated authors."
+    },
+    {
+      "question": "Is OS-01 regulated as a drug or a cosmetic?",
+      "answer": "Cosmetic. No FDA IND or drug approval is required. The products are commercially available through OneSkin. The cosmetic classification means the efficacy evidence bar is lower than for pharmaceuticals — existing peer-reviewed trials are real but small and require independent replication."
+    }
+  ]
+}
