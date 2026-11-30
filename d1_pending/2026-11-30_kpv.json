@@ -1,0 +1,42 @@
+{
+  "peptide_name": "KPV",
+  "slug": "kpv",
+  "Category": "Skin & Hair Health",
+  "primary_focus": "Anti-inflammatory tripeptide derived from alpha-MSH C-terminus; preclinical data for skin wound healing, gut mucosal repair, and NF-κB-mediated inflammation suppression; newly authorized for 503A compounding (topical and oral) under HHS interim enforcement discretion policy (October 2026)",
+  "nicknames": ["Lys-Pro-Val", "Alpha-MSH C-terminal fragment", "ACTH 11-13 fragment", "KPV tripeptide"],
+  "Status": "Research Only",
+  "rank": 77,
+  "As Of": "2026-11-30",
+  "molecular_data": {
+    "structure_type": "Tripeptide (3 amino acids)",
+    "sequence": "Lys-Pro-Val (Lysine-Proline-Valine)",
+    "molecular_weight": "340.4 Da",
+    "origin": "C-terminal tripeptide fragment of alpha-melanocyte-stimulating hormone (α-MSH); corresponds to ACTH 11-13 region",
+    "route_in_research": "Topical, oral, local injection in rodent models",
+    "mechanism": "NF-κB and IKK pathway inhibition; reduces pro-inflammatory cytokines (IL-1β, TNF-α); elevates anti-inflammatory IL-10; anti-MRSA antimicrobial activity in wound models",
+    "compounding_status": "HHS interim enforcement discretion (October 29, 2026) — 503A pharmacies may compound KPV in topical and oral formulations pending FDA formal rulemaking"
+  },
+  "Sources": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12595317/",
+    "https://www.medsci.org/v22p4175.htm",
+    "https://www.raps.org/resource/hhs-will-permit-compounding-of-six-peptides-ahead-of-formal-rulemaking.html",
+    "https://www.healio.com/news/primary-care/20261029/hhs-further-loosens-restrictions-for-several-peptides"
+  ],
+  "forum_topic_url": null,
+  "discovery_date": "2026-11-30",
+  "discovery_source": "WebSearch — HHS interim enforcement discretion policy (October 29, 2026) naming KPV alongside epitalon, MOTS-c, BPC-157, TB-500, Semax; peer-reviewed tripeptide wound healing review (PMC12595317) confirming preclinical anti-inflammatory data",
+  "faqs": [
+    {
+      "question": "What is KPV and where does it come from?",
+      "answer": "KPV (Lys-Pro-Val) is a naturally occurring tripeptide derived from the C-terminal end of alpha-melanocyte-stimulating hormone (α-MSH), specifically the ACTH 11-13 amino acid region. It is one of the smallest peptide fragments known to retain anti-inflammatory properties of the parent hormone. At just three amino acids (lysine, proline, valine), it has favorable stability and penetration characteristics for topical and oral formulations."
+    },
+    {
+      "question": "What does preclinical KPV research show?",
+      "answer": "Preclinical studies using KPV-loaded hydrogel formulations in rodent models of chemotherapy-induced oral mucositis showed significantly reduced pro-inflammatory cytokines (IL-1β, TNF-α) and elevated anti-inflammatory IL-10. Wound closure research demonstrates accelerated healing in skin models. Separate experiments found antibacterial activity against MRSA in contaminated wound models. Mechanistic studies point to inhibition of NF-κB and IKK signaling cascades as the primary anti-inflammatory pathway. No completed human clinical trials have been conducted."
+    },
+    {
+      "question": "What is KPV's current legal and regulatory status in the United States?",
+      "answer": "KPV is not FDA-approved for any indication. It is classified as a research compound. In October 2026, HHS announced an interim enforcement discretion policy allowing 503A compounding pharmacies and licensed physicians to compound KPV in topical and oral formulations while formal FDA rulemaking proceeds. This does not constitute approval or evidence of safety or efficacy. Individual states may impose additional restrictions beyond the federal policy."
+    }
+  ]
+}

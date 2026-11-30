@@ -1,0 +1,43 @@
+{
+  "peptide_name": "Semax",
+  "slug": "semax",
+  "Category": "Cognitive & Neuroprotective",
+  "primary_focus": "Synthetic ACTH 4-7 analog heptapeptide with 30+ years of Russian clinical use for ischemic stroke, cognitive enhancement, and neuroprotection; human evidence includes BDNF-elevating stroke trial (n=110) and Russian clinical studies; mechanism via BDNF upregulation and TrkB receptor activation; newly authorized for 503A compounding (intranasal) under HHS interim enforcement discretion policy (October 2026)",
+  "nicknames": ["Heptapeptide ACTH 4-7 analog", "Met-Glu-His-Phe-Pro-Gly-Pro", "Semax intranasal", "N-Pro-Gly-Pro-MEHFPGP"],
+  "Status": "Research Only",
+  "rank": 78,
+  "As Of": "2026-11-30",
+  "molecular_data": {
+    "structure_type": "Heptapeptide (7 amino acids)",
+    "sequence": "Met-Glu-His-Phe-Pro-Gly-Pro",
+    "molecular_weight": "887.1 Da",
+    "origin": "Synthetic analog of ACTH 4-7 fragment with C-terminal Pro-Gly-Pro extension for stability and enhanced brain penetration",
+    "route_in_research": "Intranasal (primary clinical route), subcutaneous (preclinical)",
+    "mechanism": "Upregulates BDNF and TrkB receptor signaling; modulates dopaminergic and serotonergic systems; neuroprotective via sigma receptor activity; reduces oxidative stress in amyloid-beta neuronal models",
+    "clinical_use": "30+ years clinical use in Russia for ischemic stroke, optic neuritis, cognitive impairment; registered as a drug in Russia",
+    "compounding_status": "HHS interim enforcement discretion (October 29, 2026) — 503A pharmacies may compound Semax in intranasal formulations pending FDA formal rulemaking"
+  },
+  "Sources": [
+    "https://pdfs.semanticscholar.org/7ccf/4ad4a72165c8aa83be280ddb598951c0f9bc.pdf",
+    "https://www.raps.org/resource/hhs-will-permit-compounding-of-six-peptides-ahead-of-formal-rulemaking.html",
+    "https://www.healio.com/news/primary-care/20261029/hhs-further-loosens-restrictions-for-several-peptides",
+    "https://meto.co/blog/semax-selank-cognitive-peptides"
+  ],
+  "forum_topic_url": null,
+  "discovery_date": "2026-11-30",
+  "discovery_source": "WebSearch — HHS interim enforcement discretion policy (October 29, 2026) naming Semax; prior overlook in discovery pipeline despite 30+ years Russian clinical record; Acta Naturae 2025 Alzheimer mouse study; stroke BDNF trial (n=110); peer-reviewed Semantic Scholar review of Semax research evidence",
+  "faqs": [
+    {
+      "question": "What is Semax and how does it work?",
+      "answer": "Semax is a synthetic heptapeptide derived from ACTH 4-7 (the amino acid sequence Met-Glu-His-Phe) with a stabilizing Pro-Gly-Pro extension at the C-terminus. This modification protects it from rapid enzymatic degradation and enhances central nervous system penetration via the intranasal route. Its primary mechanism is upregulation of brain-derived neurotrophic factor (BDNF) and activation of TrkB receptors — a pathway central to neuroplasticity, memory consolidation, and neuronal survival. It also modulates dopaminergic and serotonergic systems and shows neuroprotective activity in oxidative stress models."
+    },
+    {
+      "question": "What human evidence exists for Semax?",
+      "answer": "Most clinical evidence comes from Russian research conducted over 30 years, where Semax is registered as a pharmaceutical drug. A published clinical trial in 110 ischemic stroke patients showed that intranasal Semax (6,000 µg/day for two 10-day courses) produced measurable increases in plasma BDNF. Smaller Russian studies document cognitive improvements in patients with cognitive impairment, and there is clinical use for optic neuritis recovery. Western evidence is limited: a 24-subject fMRI study showed acute effects on default mode network connectivity, and a 2025 Acta Naturae study demonstrated improved cognitive performance on multiple tests in transgenic Alzheimer's mouse models. No large-scale Western placebo-controlled cognitive enhancement trial has been completed."
+    },
+    {
+      "question": "What is Semax's current legal status in the United States?",
+      "answer": "Semax is not FDA-approved for any indication in the United States. It has been a registered pharmaceutical drug in Russia since the early 1990s and is prescribed there for stroke recovery, cognitive impairment, and optic neuritis. In the US it is classified as a research compound. In October 2026, HHS issued an interim enforcement discretion policy permitting 503A compounding pharmacies and licensed physicians to compound Semax in intranasal formulations, pending formal FDA rulemaking. This does not constitute approval or evidence of safety or efficacy under US standards."
+    }
+  ]
+}
