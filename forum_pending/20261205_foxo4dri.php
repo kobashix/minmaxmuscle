@@ -34,7 +34,7 @@ $rest_url = home_url( '/wp-json/asgaros-forum/v1/topics' );
 $response = wp_remote_post( $rest_url, [
     'headers' => [
         'Content-Type'  => 'application/json',
-        'Authorization' => 'Basic ' . base64_encode( 'drew@teqh.com:FehTOmJZD27N2KGPmB7RoLTB' ),
+        'Authorization' => 'Basic ' . base64_encode( defined('WP_FORUM_AUTH') ? WP_FORUM_AUTH : getenv('WP_FORUM_AUTH') ),
     ],
     'body' => wp_json_encode( [
         'title'   => $topic_title,
